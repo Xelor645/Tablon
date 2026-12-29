@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Tablón de investigación</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display&family=EB+Garamond&family=Cinzel&family=Special+Elite&family=Courier+Prime&family=Caveat&family=Permanent+Marker&family=Bebas+Neue&family=Oswald&family=Montserrat&family=IM+Fell+English&family=UnifrakturMaguntia&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+<header id="bar"></header>
+<main>
+  <nav id="rail"></nav>
+  <div id="view">
+    <div id="world"><svg class="l"></svg></div>
+    <div class="hud" id="hud">
+      <button data-z="out" title="Alejar">−</button>
+      <span id="zoomPct">100%</span>
+      <button data-z="in" title="Acercar">+</button>
+      <button data-z="reset" title="Centrar vista (0)">Centrar</button>
+      <button type="button" id="zoneLockBtn" title="Bloquear o desbloquear las zonas">🔓 Zonas</button>
+    </div>
+  </div>
+  <div id="alt"></div>
+  <aside id="side"></aside>
+</main>
+<div id="ctx"></div>
+<div id="fmtBar"></div>
+<div id="acBox"></div>
+<dialog id="dlg"></dialog>
+<dialog id="dock"></dialog>
+<input type="file" id="file" accept=".json,application/json" hidden>
+<input type="file" id="noteImgFile" accept="image/*" multiple hidden>
+<script src="state-storage.js"></script>
+<script src="canvas-core.js"></script>
+<script src="app-ui.js"></script>
+<script src="mobile.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+#bar{flex-wrap:nowrap;gap:2px}
+#bar details.mb>summary{border-color:transparent;background:transparent;white-space:nowrap;padding-inline:10px}
+#bar details.mb[open]>summary{background:color-mix(in srgb,var(--ac) 25%,transparent)}
+#bar details.mb>.drop{left:0;right:auto;min-width:240px;max-height:calc(100vh - 80px);overflow:auto;z-index:100}
+#bar .mb>.drop>button,#bar .mb>.drop>.grp button{display:block;width:100%;text-align:left;border:0;background:transparent}
+#bar .mb>.drop button:hover,#bar .mb>.drop .grp button.on{background:color-mix(in srgb,var(--ac) 25%,transparent)}
+#bar .mb>.drop>.grp{display:block;border:0;background:none;padding:0}
+#bar #theme::after{content:" Tema claro / oscuro"}
+#bar #helpBtn::after{content:" Ayuda y atajos (?)"}
+#bar #q{flex:1;min-width:80px;max-width:420px;margin-left:auto}
+#bar summary{white-space:nowrap}
+/* las herramientas ya no ocupan el índice */
+#rail>small,#rail>button{display:none!important}
+#rail>.x-idx{flex:1 1 auto;max-height:none}
+#rail.mb-off{display:none!important}
+.mb-shelf{position:absolute;left:8px;top:56px;z-index:14;display:flex;flex-direction:column;flex-wrap:wrap;align-content:flex-start;gap:2px;max-height:calc(100% - 215px);padding:4px;background:var(--panel);border:1px solid var(--bd);border-radius:10px;box-shadow:0 6px 18px #0006;cursor:default}
+.mb-shelf[hidden],.mb-tabs button[hidden]{display:none}
+.mb-shelf button{width:31px;height:31px;flex:0 0 auto;padding:0;border:0;background:transparent;font-size:0;display:flex;align-items:center;justify-content:center;gap:8px}
+.mb-shelf .ic{font-size:18px}
+.mb-shelf button:hover,.mb-shelf [aria-pressed=true],.mb-shelf [aria-expanded=true]{background:color-mix(in srgb,var(--ac) 30%,transparent)}
+.mb-shelf.names button{width:184px;justify-content:flex-start;padding:0 8px;font-size:12px}
+.mb-tabs{position:absolute;left:0;bottom:190px;z-index:14;display:flex;flex-direction:column;gap:4px}
+.mb-tabs button{border-radius:0 8px 8px 0;font-size:11px;padding:6px 8px;opacity:.75}
+.hud.thread-bar[hidden]{display:none!important}
+#bar{position:relative;z-index:120}
+
+#bar details.view-picker{flex:0 0 auto}
+#bar details.view-picker>summary{border:1px solid var(--bd);border-radius:8px;padding:6px 9px;background:var(--panel)}
+#bar details.view-picker>.drop{min-width:150px;left:0;right:auto}
+#bar details.view-picker .drop button.on{background:color-mix(in srgb,var(--ac) 25%,transparent)}
+@media(max-width:760px){#bar details.view-picker{order:4}}
